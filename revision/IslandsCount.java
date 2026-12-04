@@ -39,7 +39,6 @@ public class IslandsCount {
                     !seen.contains(formKey(newI, newJ))) {
                 seen.add(formKey(newI, newJ));
                 bfs(grid, newI, newJ, seen);
-
             }
         }
     }

@@ -41,6 +41,7 @@ class AtMostMZeroesAndNOnes {
         // while for exact m zero and n one default valuw will be Integer.MIN_VALUE
         // since 0 will make a default vlaue which will be true in case of at most
         // but for exact only add when its value greater than 0
+        // {"10", "0001", "1", "0"}
         int dp[][] = new int[m+1][n+1];
         dp[0][0] = 0;
         for(int[] num: numsArray){

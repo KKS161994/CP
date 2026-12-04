@@ -1,24 +1,24 @@
 import java.util.*;
 
-public class AllOne {
+public class AllInOne {
+
+    public class Node {
+        int key,value;
+        Node prev, next;
+
+        Node(int key,int value, Node prev, Node next) {
+            this.key = key;
+            this.value = value;
+            this.prev = prev;
+            this.next = next;
+        }
+    }
     private Map<String, Integer> keyToCount;
     private Map<Integer, Node> countToNode;
     Node head;
     int max = 0;
 
-    public class Node {
-
-        Set<String> values;
-        Node next, prev;
-        int count;
-
-        Node(int count) {
-            this.count = count;
-            values = new HashSet<>();
-        }
-    }
-
-    public AllOne() {
+    public AllInOne() {
         // Initialize your data structure
         keyToCount = new HashMap<>();
         countToNode = new HashMap<>();
@@ -124,7 +124,7 @@ public class AllOne {
     }
 
     public static void main(String[] args) {
-        AllOne ds = new AllOne();
+        AllInOne ds = new AllInOne();
 
         // Test 1: Empty data structure
         check("Empty max", ds.getMaxKey().equals(""));

@@ -6,6 +6,104 @@
     "configurations": [
         {
             "type": "java",
+            "name": "EditDistance",
+            "request": "launch",
+            "mainClass": "EditDistance",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "TargetSum",
+            "request": "launch",
+            "mainClass": "TargetSum",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "MergeEmail",
+            "request": "launch",
+            "mainClass": "MergeEmail",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "TestFile",
+            "request": "launch",
+            "mainClass": "TestFile",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "LargestRectangleHistogram",
+            "request": "launch",
+            "mainClass": "LargestRectangleHistogram",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "Codec",
+            "request": "launch",
+            "mainClass": "Codec",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "BinaryTreeMaximumPathSum",
+            "request": "launch",
+            "mainClass": "BinaryTreeMaximumPathSum",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "MinimumWindowSubstring",
+            "request": "launch",
+            "mainClass": "amazon.MinimumWindowSubstring",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "ReverseKGroup",
+            "request": "launch",
+            "mainClass": "ReverseKGroup",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "CheapestFlights",
+            "request": "launch",
+            "mainClass": "CheapestFlights",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "WordLadder",
+            "request": "launch",
+            "mainClass": "WordLadder",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "MedianFinder",
+            "request": "launch",
+            "mainClass": "MedianFinder",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "NetworkDelayTIme",
+            "request": "launch",
+            "mainClass": "NetworkDelayTIme",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "NetworkDelayTime",
+            "request": "launch",
+            "mainClass": "NetworkDelayTime",
+            "projectName": ""
+        },
+        {
+            "type": "java",
             "name": "DailyTemperature",
             "request": "launch",
             "mainClass": "DailyTemperature",

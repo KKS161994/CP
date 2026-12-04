@@ -20,7 +20,7 @@ import java.util.HashMap;
 import java.util.Map;
 public class SubarraySum {
     public static void main(String args[]){
-        Map<Integer,Integer> sumToIndex = new HashMap<>();
+        Map<Integer,Integer> sumToCount = new HashMap<>();
         int target = 10;
         int[] nums = new int[5];
         int prevSum  = 0,count = 0,leftSum,newSum;
@@ -28,11 +28,11 @@ public class SubarraySum {
             
             newSum = prevSum+num;
             leftSum = newSum-target;
-            if(sumToIndex.containsKey(leftSum)){
-                count+=sumToIndex.get(leftSum);
+            if(sumToCount.containsKey(leftSum)){
+                count+=sumToCount.get(leftSum);
             }
             
-            sumToIndex.put(newSum,sumToIndex.getOrDefault(newSum,0)+1);
+            sumToCount.put(newSum,sumToCount.getOrDefault(newSum,0)+1);
             prevSum = newSum;
         }
         System.out.println("The sum count is "+count);

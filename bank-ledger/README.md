@@ -7,7 +7,7 @@ layered (hexagonal) architecture and an in-memory persistence adapter.
 
 ## Requirements
 
-- JDK 17+
+- JDK 25+
 - Maven 3.8+
 
 ## Build & test
