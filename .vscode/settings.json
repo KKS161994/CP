@@ -7,9 +7,9 @@
   "editor.suggestOnTriggerCharacters": true,
   "editor.inlineSuggest.enabled": false,
   "java.project.sourcePaths": [
-    "amazon"
+    "amazon",
+    "bloomberg"
   ],
-  "java.debug.settings.onBuildFailureProceed": true,
   "[java]": {
     "editor.defaultFormatter": "redhat.java"
   }

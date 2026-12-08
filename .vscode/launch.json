@@ -6,6 +6,55 @@
     "configurations": [
         {
             "type": "java",
+            "name": "RandomizedSet",
+            "request": "launch",
+            "mainClass": "RandomizedSet",
+            "projectName": "bloomberg"
+        },
+        {
+            "type": "java",
+            "name": "MeetingRooms2",
+            "request": "launch",
+            "mainClass": "MeetingRooms2",
+            "projectName": "bloomberg"
+        },
+        {
+            "type": "java",
+            "name": "InvalidTransactions",
+            "request": "launch",
+            "mainClass": "InvalidTransactions",
+            "projectName": "bloomberg"
+        },
+        {
+            "type": "java",
+            "name": "DecodeString",
+            "request": "launch",
+            "mainClass": "DecodeString",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "TrappingRainWater",
+            "request": "launch",
+            "mainClass": "TrappingRainWater",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "Wordsearch",
+            "request": "launch",
+            "mainClass": "Wordsearch",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "WordSearch",
+            "request": "launch",
+            "mainClass": "WordSearch",
+            "projectName": ""
+        },
+        {
+            "type": "java",
             "name": "EditDistance",
             "request": "launch",
             "mainClass": "EditDistance",
